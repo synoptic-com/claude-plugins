@@ -9,7 +9,7 @@
     {
       "name": "synoptic",
       "source": "./plugins/synoptic",
-      "description": "Follow live news, company events and data releases. Monitor social media accounts, Telegram channels and GitHub repositories, and publish your own feeds with Synoptic."
+      "description": "Read news, SEC filings and economic releases alongside updates from X, Telegram and GitHub. Build a dashboard or publish your own feed."
     }
   ]
 }

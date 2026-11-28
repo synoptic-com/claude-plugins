@@ -1,10 +1,10 @@
 # Synoptic
 
-Follow live news, company events and data releases with [Synoptic](https://www.synoptic.com/) in Claude. Monitor Telegram channels and GitHub repositories, and bring your sources together in one workspace.
+Read live news, company announcements and data releases in Claude with [Synoptic](https://www.synoptic.com/).
 
-Monitor social media posts and account activity. Track selected accounts, keywords, hashtags, cashtags and search queries across supported feeds. Follow changes such as new follows, unfollows and profile updates to stay informed about companies, competitors, products and emerging conversations. Build custom monitoring streams around the social media sources and topics you care about.
+Choose the X accounts, Telegram channels and GitHub repositories you want in your feed. On X, supported feeds include posts, profile updates and changes to who an account follows. Use keywords, hashtags, cashtags or search queries to build a feed around a topic.
 
-Set up ongoing monitoring for company announcements, competitor activity, product launches and other topics. Choose supported channels, repositories and collection criteria, or request a custom stream for sources, events or data you need.
+If a source or event you need is missing from the catalog, you can request a custom stream.
 
 Discover financial, business and technology feeds, including press releases from PRNewswire and GlobeNewswire, SEC EDGAR filings, IPO developments, court proceedings and Supreme Court opinions.
 
@@ -21,7 +21,7 @@ Synoptic handles ongoing collection. Coverage, monitoring options, delivery spee
 ## Skills
 
 - **read-streams**: find source-specific feeds and read accessible updates.
-- **configure-source-monitoring**: set up supported tracking and change target selections without dropping existing ones.
+- **configure-source-monitoring**: choose which accounts, channels or repositories appear in a configurable feed.
 - **connect-feed-to-app**: prepare REST, WebSocket and structured publishing integrations.
 - **publish-content**: create your own feeds and publish content you approve.
 - **manage-workspace**: organize dashboards, collections, and keyword, regex or AI filters.

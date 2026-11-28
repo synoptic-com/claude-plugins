@@ -1,8 +1,8 @@
 {
   "name": "synoptic",
   "displayName": "Synoptic",
-  "version": "1.0.1",
-  "description": "Follow live news, company events and data releases. Monitor social media accounts, Telegram channels and GitHub repositories, and publish your own feeds with Synoptic.",
+  "version": "1.0.2",
+  "description": "Read news, SEC filings and economic releases alongside updates from X, Telegram and GitHub. Build a dashboard or publish your own feed.",
   "author": {
     "name": "Synoptic",
     "email": "info@synoptic.com",
