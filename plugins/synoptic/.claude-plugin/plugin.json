@@ -1,7 +1,7 @@
 {
   "name": "synoptic",
   "displayName": "Synoptic",
-  "version": "1.0.2",
+  "version": "1.0.1",
   "description": "Read news, SEC filings and economic releases alongside updates from X, Telegram and GitHub. Build a dashboard or publish your own feed.",
   "author": {
     "name": "Synoptic",
