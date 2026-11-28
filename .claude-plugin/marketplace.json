@@ -9,7 +9,7 @@
     {
       "name": "synoptic",
       "source": "./plugins/synoptic",
-      "description": "Follow live feeds from Twitter/X, Telegram and GitHub to press releases, SEC filings, IPOs, court dockets and economic releases, and publish your own feeds with Synoptic."
+      "description": "Follow live news, company events and data releases. Monitor social media accounts, Telegram channels and GitHub repositories, and publish your own feeds with Synoptic."
     }
   ]
 }

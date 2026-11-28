@@ -1,6 +1,6 @@
 ---
 name: read-streams
-description: Find and read Synoptic feeds for Twitter/X, Telegram, GitHub, news, press releases, SEC filings, IPOs, courts, economic releases, government updates, and Truth Social. Use to discover feeds, research updates, compare source coverage, or follow streams.
+description: Find and read Synoptic feeds for social media, Telegram, GitHub, news, press releases, SEC filings, IPOs, courts, economic releases, government updates, and Truth Social. Use to discover feeds, research updates, compare source coverage, or follow streams.
 ---
 
 # Read Synoptic streams
@@ -13,7 +13,7 @@ Search for the source and event type the user needs. A catalog match is a candid
 
 | User's interest | Useful discovery terms and distinctions |
 | --- | --- |
-| Social and developer activity | Twitter/X account posts, keywords, hashtags, cashtags, search queries, follows/unfollows, and profile changes; Telegram channel posts; GitHub repository activity; Truth Social posts. These can be separate feeds or target types. |
+| Social and developer activity | Social media account posts, keywords, hashtags, cashtags, search queries, follows/unfollows, and profile changes; Telegram channel posts; GitHub repository activity; Truth Social posts. These can be separate feeds or target types. |
 | News and company events | Financial, business, and technology news; company announcements, competitor updates, product launches, PRNewswire and GlobeNewswire press releases. |
 | Filings and courts | SEC EDGAR filings, IPO developments, federal court cases and docket updates, and U.S. Supreme Court opinions. Match the filing or court coverage described by the provider. |
 | Economic releases | CPI, PPI, jobs releases including nonfarm payrolls, and available economic calendars. A calendar entry and a released result are different records. |
