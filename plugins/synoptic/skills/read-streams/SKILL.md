@@ -9,6 +9,8 @@ Use this plugin's Synoptic MCP tools. Public stream discovery and metadata work 
 
 ## Choose the source family
 
+If the user wants to track another person’s activity through feed history, apply the [monitoring consent rule](../configure-source-monitoring/SKILL.md#monitoring-a-person) before retrieving it.
+
 Search for the source and event type the user needs. A catalog match is a candidate, not proof that it covers every requested event.
 
 | User's interest | Useful discovery terms and distinctions |

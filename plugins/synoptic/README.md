@@ -2,7 +2,7 @@
 
 Follow live news, company events and data releases with [Synoptic](https://www.synoptic.com/) in Claude. Monitor Telegram channels and GitHub repositories, and bring your sources together in one workspace.
 
-Monitor social media posts and account activity. Track selected accounts, keywords, hashtags, cashtags and search queries across supported feeds. Follow changes such as new follows, unfollows and profile updates to stay informed about companies, competitors, products and emerging conversations. Build custom monitoring streams around the social media sources and topics you care about.
+Track posts, follows, unfollows and profile updates from selected social accounts, or follow topics using keywords, hashtags, cashtags and search queries. Before tracking another person’s activity, you must tell them which activity you intend to track and get their consent, even if their account is public. Synoptic does not contact that person when you select a target. The stream owner can see the combined targets selected by subscribers.
 
 Set up ongoing monitoring for company announcements, competitor activity, product launches and other topics. Choose supported channels, repositories and collection criteria, or request a custom stream for sources, events or data you need.
 

@@ -21,6 +21,8 @@ Use this plugin's Synoptic MCP tools with a linked account; stream API keys cann
 
 ## Incoming-update filters
 
+Apply the [monitoring consent rule](../configure-source-monitoring/SKILL.md#monitoring-a-person) before setting up a collection or filter to track another person’s activity.
+
 Collection `filters.includeKeywords` and `filters.excludeKeywords` accept `all`, `any`, and `phrase` strings. `filters.regex` accepts a JavaScript regular expression in `/pattern/flags` form, up to 4,000 characters; keep the intended pattern and flags. These filters and an attached AI filter apply in Synoptic's collection processing, including to incoming posts. They do not change the upstream provider's collection targets; use the configure-source-monitoring skill for that.
 
 ## AI filters

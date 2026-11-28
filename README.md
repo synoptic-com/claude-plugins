@@ -4,7 +4,7 @@ Claude plugins for [Synoptic](https://www.synoptic.com/) news feeds and source m
 
 | Plugin | Description |
 | --- | --- |
-| [synoptic](plugins/synoptic) | Follow live news, company events and data releases. Monitor social media accounts, Telegram channels and GitHub repositories, and publish your own feeds with Synoptic. |
+| [synoptic](plugins/synoptic) | Follow news, company events, data releases, social feeds, Telegram channels and GitHub repositories, or publish your own feeds. Before tracking someone’s activity, tell them what you’ll track and get their consent. Synoptic does not notify them. |
 
 ## Install
 

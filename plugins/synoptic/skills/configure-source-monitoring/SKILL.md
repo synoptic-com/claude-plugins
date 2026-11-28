@@ -7,6 +7,10 @@ description: Configure supported Synoptic source monitors and custom scraper tar
 
 Set up monitoring with existing Synoptic feeds and their supported target configuration. Creating a publishing stream does not set up a scraper. Coverage, target formats, update speed, delays, and account limits vary by feed.
 
+## Monitoring a person
+
+Before using a feed to track another person’s activity, proceed only if the user confirms that the person was told which activity would be tracked and agreed to it. If that is unclear, ask before taking action. Synoptic does not notify the person. This applies even to public accounts, searches by name or handle, and existing feeds. Removing a target does not require consent.
+
 ## Select the monitor and targets
 
 Find candidate feeds with `search`, then inspect them with `get_stream`. A Twitter/X feed for account posts, search queries, follows/unfollows, or profile changes does not cover the others. Telegram channels and GitHub repository activity need their matching provider feed. For news, filings, government releases, and other event feeds, use the source families in the read-streams skill.

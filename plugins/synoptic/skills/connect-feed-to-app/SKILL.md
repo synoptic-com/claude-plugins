@@ -9,6 +9,8 @@ Use the MCP tools to discover feeds and inspect the user's configuration. Applic
 
 ## Choose the feed and access
 
+Apply the [monitoring consent rule](../configure-source-monitoring/SKILL.md#monitoring-a-person) before setting up an integration to track another person’s activity.
+
 Resolve stream IDs with `search`, `streams_all`, or `streams_following`, and inspect `get_stream` for coverage, `apiAccessEnabled`, and custom-target instructions. Use the read-streams skill for source selection and sample posts, and the configure-source-monitoring skill when a supported tracker needs accounts, channels, repositories, or search criteria configured. Keep the user's source and event type; do not hardcode another account's stream IDs.
 
 Metadata visibility, permission to read posts, and API access are separate. Report unknown entitlement or delivery restrictions.
