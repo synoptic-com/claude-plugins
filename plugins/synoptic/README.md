@@ -1,8 +1,22 @@
 # Synoptic
 
-Follow live feeds from Twitter/X, Telegram and GitHub to press releases, SEC filings, IPOs, court dockets and economic releases, and publish your own feeds with [Synoptic](https://www.synoptic.com/), from Claude.
+Follow live news, company events and data releases with [Synoptic](https://www.synoptic.com/) in Claude. Monitor Telegram channels and GitHub repositories, and bring your sources together in one workspace.
 
-Synoptic is a marketplace of feeds from Synoptic and independent providers. With this plugin, Claude can find feeds for news, press releases, SEC filings, IPOs, court updates, economic releases and government announcements, read their updates, set up supported source monitors, organize your Synoptic workspace, publish your own feeds, and explain how an application can receive a feed over Synoptic's REST and WebSocket APIs. Ongoing collection runs in Synoptic; coverage, update speed, filters and API access depend on the feed and your account.
+Monitor social media posts and account activity. Track selected accounts, keywords, hashtags, cashtags and search queries across supported feeds. Follow changes such as new follows, unfollows and profile updates to stay informed about companies, competitors, products and emerging conversations. Build custom monitoring streams around the social media sources and topics you care about.
+
+Set up ongoing monitoring for company announcements, competitor activity, product launches and other topics. Choose supported channels, repositories and collection criteria, or request a custom stream for sources, events or data you need.
+
+Discover financial, business and technology feeds, including press releases from PRNewswire and GlobeNewswire, SEC EDGAR filings, IPO developments, court proceedings and Supreme Court opinions.
+
+Keep up with economic indicators such as CPI, PPI and employment reports. Explore feeds covering federal contracts, defense awards, trademark registrations, White House announcements, executive orders, congressional trading disclosures and Truth Social posts.
+
+Organize feeds into dashboards and narrow incoming updates using supported keyword rules, exclusions, regular expressions or AI filters. Read relevant items from streams you can access.
+
+Connect feeds to applications and AI agents using available APIs, WebSockets and structured data. Check each feed’s coverage and access requirements before integrating.
+
+Publish your own research, news, discoveries or datasets through Synoptic’s marketplace, where users can both consume and distribute feeds.
+
+Synoptic handles ongoing collection. Coverage, monitoring options, delivery speed, filtering and API availability depend on the feed and account.
 
 ## Skills
 
