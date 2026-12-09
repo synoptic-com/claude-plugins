@@ -4,7 +4,7 @@ Claude plugins for [Synoptic](https://www.synoptic.com/) news feeds and source m
 
 | Plugin | Description |
 | --- | --- |
-| [synoptic](plugins/synoptic) | Read news, SEC filings and economic releases alongside updates from X, Telegram and GitHub. Build a dashboard or publish your own feed. |
+| [synoptic](plugins/synoptic) | Read news, SEC filings, economic releases and updates from X, Telegram and GitHub. Download scheduled archives from streams with exports enabled, build a dashboard or publish your own feed. |
 
 ## Install
 

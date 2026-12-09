@@ -20,7 +20,7 @@ Synoptic handles ongoing collection. Coverage, monitoring options, delivery spee
 
 ## Skills
 
-- **read-streams**: find source-specific feeds and read accessible updates.
+- **read-streams** finds source-specific feeds, reads accessible updates and gets scheduled archives from streams with exports enabled.
 - **configure-source-monitoring**: choose which accounts, channels or repositories appear in a configurable feed.
 - **connect-feed-to-app**: prepare REST, WebSocket and structured publishing integrations.
 - **publish-content**: create your own feeds and publish content you approve.
@@ -46,7 +46,7 @@ The plugin contains skills and one remote connector. It runs nothing on your com
 
 Tool calls go to Synoptic's MCP server at `https://mcp.api.synoptic.com/mcp`, operated by Synoptic. Depending on what you ask, Claude sends:
 
-- search terms and stream, post and user IDs, to find feeds and read posts;
+- search terms, stream, post and user IDs, and requested archive keys to find feeds, read posts and retrieve downloads.
 - stream names, descriptions and post text you ask Claude to publish;
 - changes to your follows, target selections, workspace, profile and notification settings;
 - stream and feature requests, each of which opens a support ticket with the Synoptic team.

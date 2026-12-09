@@ -10,6 +10,7 @@ Use base URL `https://api.synoptic.com` with the appropriate key in `x-api-key`:
 - `GET /v1/streams/{streamId}/posts` for bounded history; `limit` is at most 50 and `nextToken` continues the list.
 - `GET /v1/streams/{streamId}/posts/search` for post-text search with `offset` pagination.
 - `GET /v1/streams/{streamId}/post/{postId}` for one post.
+- For streams with an active `exportInterval`, list archives with `GET /v1/streams/{streamId}/export`. Send 1–10 returned keys in `{"keys":[...]}` to `POST` at the same path. Download the gzip files using the returned URLs within 30 minutes.
 
 History, search, and enterprise-history endpoints are each limited to one request per second. On HTTP 429, wait at least one second and add jitter. Prefer WebSocket for ongoing updates. See the [REST reference](https://docs.synoptic.com/s/rest/api-reference).
 
